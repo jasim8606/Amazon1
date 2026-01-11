@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="data:image/jpeg;base64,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">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #232f3e;
+            color: white;
+            padding: 15px 20px;
+            flex-wrap: wrap;
+            position: relative;
+        }
+
+        .logo a {
+            color: #ff9900;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+            gap: 15px;
+        }
+
+        .nav-links li a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            transition: background-color 0.3s;
+            display: block;
+            border-radius: 4px;
+        }
+
+        .nav-links li a:hover {
+            background-color: #37475a;
+        }
+
+        /* Search Box */
+        .searchBox {
+            display: flex;
+            max-width: 300px;
+            width: 100%;
+            align-items: center;
+            background: #2f3640;
+            border-radius: 50px;
+            position: relative;
+        }
+
+        .searchInput {
+            border: none;
+            background: none;
+            outline: none;
+            color: white;
+            font-size: 15px;
+            padding: 15px 60px 15px 20px;
+            width: 100%;
+        }
+
+        .searchButton {
+            position: absolute;
+            right: 5px;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: linear-gradient(90deg, #2AF598 0%, #009EFD 100%);
+            border: 0;
+            cursor: pointer;
+            transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .searchButton:hover {
+            background-color: #1A1A1A;
+            box-shadow: rgba(0, 0, 0, 0.5) 0 10px 20px;
+            transform: translateY(-3px);
+        }
+
+        .searchButton:active {
+            box-shadow: none;
+            transform: translateY(0);
+        }
+
+        .searchButton svg {
+            width: 25px;
+            height: 25px;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-icons a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.3rem;
+            transition: color 0.3s;
+        }
+
+        .nav-icons a:hover {
+            color: #ff9900;
+        }
+
+        /* Product Grid Container */
+        .products-container {
+            padding: 40px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        /* Product Card */
+        .product-card {
+            background: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product-card-content {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card h1 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #232f3e;
+        }
+
+        .price {
+            color: #B12704;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .product-card p {
+            color: #666;
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+
+        .product-card button {
+            border: none;
+            padding: 12px 24px;
+            color: white;
+            background-color: #ff9900;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            font-weight: bold;
+        }
+
+        .product-card button:hover {
+            background-color: #e68a00;
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 992px) {
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                gap: 25px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .navbar {
+                padding: 10px 15px;
+            }
+
+            .menu-toggle {
+                display: block;
+                order: 3;
+            }
+
+            .logo {
+                order: 1;
+            }
+
+            .searchBox {
+                order: 2;
+                max-width: 200px;
+                margin: 0 10px;
+            }
+
+            .nav-links {
+                order: 4;
+                width: 100%;
+                flex-direction: column;
+                background-color: #37475a;
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.3s ease;
+                margin-top: 10px;
+                border-radius: 4px;
+            }
+
+            .nav-links.active {
+                max-height: 300px;
+            }
+
+            .nav-links li {
+                width: 100%;
+                text-align: center;
+            }
+
+            .nav-icons {
+                order: 5;
+                width: 100%;
+                justify-content: center;
+                margin-top: 10px;
+                padding-top: 10px;
+                border-top: 1px solid #37475a;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                gap: 20px;
+            }
+
+            .product-card img {
+                height: 200px;
+            }
+
+            .searchInput {
+                font-size: 14px;
+                padding: 12px 50px 12px 15px;
+            }
+
+            .searchButton {
+                width: 40px;
+                height: 40px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .logo a {
+                font-size: 1.5rem;
+            }
+
+            .searchBox {
+                max-width: 150px;
+            }
+
+            .searchInput {
+                font-size: 12px;
+                padding: 10px 45px 10px 12px;
+            }
+
+            .searchButton {
+                width: 35px;
+                height: 35px;
+            }
+
+            .searchButton svg {
+                width: 20px;
+                height: 20px;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .products-container {
+                padding: 20px 10px;
+            }
+
+            .product-card h1 {
+                font-size: 1.1rem;
+            }
+
+            .price {
+                font-size: 1.3rem;
+            }
+
+            .nav-icons a {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* Extra small devices */
+        @media screen and (max-width: 320px) {
+            .navbar {
+                padding: 8px 10px;
+            }
+
+            .logo a {
+                font-size: 1.3rem;
+            }
+
+            .searchBox {
+                max-width: 120px;
+            }
+
+            .product-card-content {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#">Amazon</a>
+            </div>
+            
+            <div class="searchBox">
+                <input class="searchInput" type="text" placeholder="Search Items">
+                <button class="searchButton">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="29" height="29" viewBox="0 0 29 29" fill="none">
+                        <g clip-path="url(#clip0_2_17)">
+                            <g filter="url(#filter0_d_2_17)">
+                                <path d="M23.7953 23.9182L19.0585 19.1814M19.0585 19.1814C19.8188 18.4211 20.4219 17.5185 20.8333 16.5251C21.2448 15.5318 21.4566 14.4671 21.4566 13.3919C21.4566 12.3167 21.2448 11.252 20.8333 10.2587C20.4219 9.2653 19.8188 8.36271 19.0585 7.60242C18.2982 6.84214 17.3956 6.23905 16.4022 5.82759C15.4089 5.41612 14.3442 5.20435 13.269 5.20435C12.1938 5.20435 11.1291 5.41612 10.1358 5.82759C9.1424 6.23905 8.23981 6.84214 7.47953 7.60242C5.94407 9.13789 5.08145 11.2204 5.08145 13.3919C5.08145 15.5634 5.94407 17.6459 7.47953 19.1814C9.01499 20.7168 11.0975 21.5794 13.269 21.5794C15.4405 21.5794 17.523 20.7168 19.0585 19.1814Z" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" shape-rendering="crispEdges"></path>
+                            </g>
+                        </g>
+                        <defs>
+                            <filter id="filter0_d_2_17" x="-0.418549" y="3.70435" width="29.7139" height="29.7139" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                <feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood>
+                                <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"></feColorMatrix>
+                                <feOffset dy="4"></feOffset>
+                                <feGaussianBlur stdDeviation="2"></feGaussianBlur>
+                                <feComposite in2="hardAlpha" operator="out"></feComposite>
+                                <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"></feColorMatrix>
+                                <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2_17"></feBlend>
+                                <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2_17" result="shape"></feBlend>
+                            </filter>
+                            <clipPath id="clip0_2_17">
+                                <rect width="28.0702" height="28.0702" fill="white" transform="translate(0.403503 0.526367)"></rect>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                </button>
+            </div>
+
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="#" title="Search">🔍</a>
+                <a href="#" title="Account">👤</a>
+                <a href="#" title="Cart">🛒</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="products-container">
+        <h2 style="font-size: 2rem; color: #232f3e; margin-bottom: 10px;">Featured Products</h2>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x250/4A90E2/FFFFFF?text=Product+1" alt="Product 1">
+                <div class="product-card-content">
+                    <h1>Wireless Headphones</h1>
+                    <p class="price">$79.99</p>
+                    <p>High-quality wireless headphones with noise cancellation and premium sound.</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x250/E74
